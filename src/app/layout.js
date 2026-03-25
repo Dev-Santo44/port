@@ -20,7 +20,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${syne.variable}`}>
+    <html lang="en" className={`${dmSans.variable} ${syne.variable}`} data-scroll-behavior="smooth">
       <body className="antialiased font-sans">
         {children}
       </body>

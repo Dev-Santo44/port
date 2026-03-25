@@ -1,4 +1,4 @@
-import Navbar from "@/components/Navbar";
+import Navbar from "@/components/Navbar"; 
 import Hero from "@/components/Hero";
 import Process from "@/components/Process";
 import Skills from "@/components/Skills";
@@ -13,7 +13,6 @@ export default function Home() {
       <Hero />
       <Process />
       <Skills />
-      <Projects />
       <Connect />
       <Footer />
     </main>

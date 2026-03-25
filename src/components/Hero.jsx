@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import FadeIn from "./FadeIn";
 
 export default function Hero() {
@@ -39,7 +40,9 @@ export default function Hero() {
             </p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
               <button className="cta-btn" onClick={() => scrollTo("Connect")}>Start a Project →</button>
-              <button className="outline-btn" onClick={() => scrollTo("Process")}>See My Process</button>
+              <Link href="/projects" className="outline-btn" style={{ textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
+                View My Work
+              </Link>
             </div>
             <div className="stats-row" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 16, marginTop: 48 }}>
               {[["15+", "Projects Built"], ["3+", "Years Experience"], ["100%", "Delivery Rate"]].map(([n, l]) => (

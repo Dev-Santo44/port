@@ -1,8 +1,12 @@
 "use client";
 import { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { NAV_LINKS } from "@/constants";
 
 export default function Navbar() {
+  const pathname = usePathname();
+  const router = useRouter();
   const [activeNav, setActiveNav] = useState("About");
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -13,10 +17,19 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollTo = (id) => {
-    document.getElementById(id.toLowerCase())?.scrollIntoView({ behavior: "smooth" });
-    setActiveNav(id);
+  const handleNav = (l) => {
     setMenuOpen(false);
+    if (l === "Projects") {
+      router.push("/projects");
+      return;
+    }
+
+    if (pathname !== "/") {
+      router.push(`/#${l.toLowerCase()}`);
+    } else {
+      document.getElementById(l.toLowerCase())?.scrollIntoView({ behavior: "smooth" });
+      setActiveNav(l);
+    }
   };
 
   return (
@@ -29,15 +42,17 @@ export default function Navbar() {
       padding: "0 5%",
     }}>
       <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 64 }}>
-        <div style={{ fontFamily: "var(--font-syne), sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "#0f172a", letterSpacing: "-0.02em" }}>
+        <Link href="/" style={{ textDecoration: "none", fontFamily: "var(--font-syne), sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "#0f172a", letterSpacing: "-0.02em" }}>
           SD<span style={{ color: "#0ea5e9" }}>.</span>
-        </div>
+        </Link>
         <div className="nav-desktop" style={{ display: "flex", gap: 4 }}>
           {NAV_LINKS.map(l => (
-            <button key={l} className={`nav-link ${activeNav === l ? "active" : ""}`} onClick={() => scrollTo(l)}>{l}</button>
+            <button key={l} 
+              className={`nav-link ${(pathname === "/" && activeNav === l) || (pathname === "/projects" && l === "Projects") ? "active" : ""}`} 
+              onClick={() => handleNav(l)}>{l}</button>
           ))}
         </div>
-        <button className="cta-btn" style={{ padding: "8px 20px", fontSize: "0.85rem" }} onClick={() => scrollTo("Connect")}>
+        <button className="cta-btn" style={{ padding: "8px 20px", fontSize: "0.85rem" }} onClick={() => handleNav("Connect")}>
           Let's Build →
         </button>
         <button className="mobile-menu-btn" onClick={() => setMenuOpen(!menuOpen)}
@@ -48,7 +63,7 @@ export default function Navbar() {
       {menuOpen && (
         <div className="mobile-menu" style={{ background: "white", borderTop: "1px solid #e2e8f0", padding: "12px 5%" }}>
           {NAV_LINKS.map(l => (
-            <button key={l} className="nav-link" style={{ display: "block", width: "100%", textAlign: "left", marginBottom: 4 }} onClick={() => scrollTo(l)}>{l}</button>
+            <button key={l} className="nav-link" style={{ display: "block", width: "100%", textAlign: "left", marginBottom: 4 }} onClick={() => handleNav(l)}>{l}</button>
           ))}
         </div>
       )}
