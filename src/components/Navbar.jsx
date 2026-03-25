@@ -23,6 +23,10 @@ export default function Navbar() {
       router.push("/projects");
       return;
     }
+    if (l === "Pricing") {
+      router.push("/pricing");
+      return;
+    }
 
     if (pathname !== "/") {
       router.push(`/#${l.toLowerCase()}`);
@@ -48,8 +52,18 @@ export default function Navbar() {
         <div className="nav-desktop" style={{ display: "flex", gap: 4 }}>
           {NAV_LINKS.map(l => (
             <button key={l} 
-              className={`nav-link ${(pathname === "/" && activeNav === l) || (pathname === "/projects" && l === "Projects") ? "active" : ""}`} 
-              onClick={() => handleNav(l)}>{l}</button>
+              className={`nav-link ${(pathname === "/" && activeNav === l) || (pathname === "/projects" && l === "Projects") || (pathname === "/pricing" && l === "Pricing") ? "active" : ""}`} 
+              style={l === "Pricing" ? { color: "#0ea5e9", position: "relative" } : {}}
+              onClick={() => handleNav(l)}>
+              {l}
+              {l === "Pricing" && (
+                <span style={{
+                  position: "absolute", top: -8, right: -12, fontSize: "0.55rem",
+                  background: "#0ea5e9", color: "white", padding: "1px 5px",
+                  borderRadius: 4, fontWeight: 800, textTransform: "uppercase"
+                }}>New</span>
+              )}
+            </button>
           ))}
         </div>
         <button className="cta-btn" style={{ padding: "8px 20px", fontSize: "0.85rem" }} onClick={() => handleNav("Connect")}>
@@ -63,7 +77,16 @@ export default function Navbar() {
       {menuOpen && (
         <div className="mobile-menu" style={{ background: "white", borderTop: "1px solid #e2e8f0", padding: "12px 5%" }}>
           {NAV_LINKS.map(l => (
-            <button key={l} className="nav-link" style={{ display: "block", width: "100%", textAlign: "left", marginBottom: 4 }} onClick={() => handleNav(l)}>{l}</button>
+            <button key={l} className="nav-link" style={{ display: "block", width: "100%", textAlign: "left", marginBottom: 4, position: "relative" }} onClick={() => handleNav(l)}>
+              {l}
+              {l === "Pricing" && (
+                <span style={{
+                  marginLeft: 8, fontSize: "0.55rem",
+                  background: "#0ea5e9", color: "white", padding: "1px 5px",
+                  borderRadius: 4, fontWeight: 800, textTransform: "uppercase"
+                }}>New</span>
+              )}
+            </button>
           ))}
         </div>
       )}

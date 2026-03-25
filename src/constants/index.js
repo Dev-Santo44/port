@@ -1,4 +1,51 @@
-export const NAV_LINKS = ["About", "Process", "Skills", "Projects", "Connect"];
+export const NAV_LINKS = ["About", "Process", "Skills", "Projects", "Pricing", "Connect"];
+
+export const PRICING_TIERS = [
+  {
+    name: "Basic",
+    price: "3000",
+    desc: "Single-tier full stack solution with one-time delivery and manual updates.",
+    features: [
+      "Custom UI Design",
+      "Core Backend Logic",
+      "One-time Deployment",
+      "Manual Handover",
+      "Basic Documentation"
+    ],
+    color: "#94a3b8",
+    popular: false
+  },
+  {
+    name: "Intermediate",
+    price: "5000",
+    desc: "Advanced solution with AI integration and interactive chatbot capabilities.",
+    features: [
+      "Everything in Basic",
+      "AI Model Integration",
+      "Chatbot Development",
+      "Third-party API Sync",
+      "Performance Tuning",
+      "1 Week Support"
+    ],
+    color: "#0ea5e9",
+    popular: true
+  },
+  {
+    name: "Advance",
+    price: "10000",
+    desc: "Full-scale enterprise-ready project with detailed reports and complete support.",
+    features: [
+      "Everything in Intermediate",
+      "Multi-modal AI Setup",
+      "Full Project Reports",
+      "Academic Support",
+      "Priority Bug Fixes",
+      "Support till Submission"
+    ],
+    color: "#8b5cf6",
+    popular: false
+  }
+];
 
 export const SKILLS = [
   { category: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "HTML/CSS"] },
