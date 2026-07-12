@@ -8,14 +8,115 @@ import BuildWithMeContact from "@/components/BuildWithMeContact";
 import { SERVICES, PROCESS } from "@/constants";
 
 export const metadata = {
-  title: "Build With Me | Shantanu Dhane",
+  title: "Build With Me | CS Project & MVP Help",
   description:
-    "Hire Shantanu Dhane for web development, app development, AI integration, ML, SEO and more. Transparent pricing starting from ₹5,000.",
+    "Need help with your final year CS/IT project or building a student startup MVP? Hire Shantanu Dhane for web development, app development, AI integration, and documentation. Pricing starts at ₹5,000.",
+  alternates: {
+    canonical: "/build-with-me",
+  },
+  openGraph: {
+    title: "Build With Me | Final Year Project & MVP Developer",
+    description:
+      "Get expert help with your CS/IT final year project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
+    url: "https://shantanudhane.vercel.app/build-with-me",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Build With Me | Final Year Project & MVP Developer",
+    description:
+      "Get expert help with your CS/IT final year project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
+  },
+};
+
+// Service schema JSON-LD — powers price snippets in Google results
+const servicesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Freelance Services by Shantanu Dhane",
+  itemListElement: [
+    {
+      "@type": "Service",
+      position: 1,
+      name: "Web Development",
+      description: "Business sites, portfolios, landing pages, and dashboards — responsive and production-ready.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "8000", priceCurrency: "INR", priceSpecification: { "@type": "UnitPriceSpecification", price: "8000", priceCurrency: "INR", unitText: "project" } },
+    },
+    {
+      "@type": "Service",
+      position: 2,
+      name: "App Development",
+      description: "Single-platform mobile or cross-platform apps with core features and a clean backend.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "20000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 3,
+      name: "Web + App Combo",
+      description: "A matching website and app built together on a shared backend — one coherent product.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "35000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 4,
+      name: "Machine Learning",
+      description: "Custom ML features integrated into your existing product — trained, tested, and deployed.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "22000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 5,
+      name: "AI Integration",
+      description: "Chatbots, automation pipelines, and AI-assisted features wired into your product.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "15000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 6,
+      name: "Dataset Creation",
+      description: "Collecting, cleaning, and labeling structured data — ready for training or analysis.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "6000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 7,
+      name: "Model Training",
+      description: "Fine-tune or train models on your proprietary data with full evaluation and handoff.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "25000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 8,
+      name: "Tech Strategy",
+      description: "Product roadmap, tech-stack advisory, and digital strategy for startups and tech companies.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "10000", priceCurrency: "INR" },
+    },
+    {
+      "@type": "Service",
+      position: 9,
+      name: "SEO",
+      description: "On-page and technical SEO audit, fixes, and ongoing optimisation to rank and retain traffic.",
+      provider: { "@type": "Person", name: "Shantanu Dhane" },
+      offers: { "@type": "Offer", price: "5000", priceCurrency: "INR", priceSpecification: { "@type": "UnitPriceSpecification", price: "5000", priceCurrency: "INR", unitText: "month" } },
+    },
+  ],
 };
 
 export default function BuildWithMePage() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+      />
       <Navbar />
 
       {/* ─── HERO ─── */}

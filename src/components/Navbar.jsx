@@ -31,6 +31,10 @@ export default function Navbar() {
       router.push("/build-with-me");
       return;
     }
+    if (l === "Blog") {
+      router.push("/blog");
+      return;
+    }
 
     if (pathname !== "/") {
       router.push(`/#${l.toLowerCase()}`);
@@ -50,7 +54,7 @@ export default function Navbar() {
       padding: "0 5%",
     }}>
       <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 64 }}>
-        <Link href="/" style={{ textDecoration: "none", fontFamily: "var(--font-syne), sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "#0f172a", letterSpacing: "-0.02em" }}>
+         <Link href="/" style={{ textDecoration: "none", fontFamily: "var(--font-syne), sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "#0f172a", letterSpacing: "-0.02em" }}>
           SD<span style={{ color: "#0ea5e9" }}>.</span>
         </Link>
         <div className="nav-desktop" style={{ display: "flex", gap: 4 }}>
@@ -60,7 +64,8 @@ export default function Navbar() {
                 (pathname === "/" && activeNav === l) ||
                 (pathname === "/projects" && l === "Projects") ||
                 (pathname === "/tools" && l === "Tools") ||
-                (pathname === "/build-with-me" && l === "Build With Me")
+                (pathname === "/build-with-me" && l === "Build With Me") ||
+                (pathname.startsWith("/blog") && l === "Blog")
                   ? "active" : ""
               }`} 
               onClick={() => handleNav(l)}>

@@ -4,10 +4,50 @@ import FadeIn from "@/components/FadeIn";
 import { TOOLS } from "@/constants";
 
 export const metadata = {
-  title: "Tools | Shantanu Dhane",
+  title: "Tools",
   description:
     "Free software tools built by Shantanu Dhane. Download Windows apps, utilities, and productivity tools — no cost, no subscription.",
+  alternates: {
+    canonical: "/tools",
+  },
+  openGraph: {
+    title: "Tools | Shantanu Dhane",
+    description:
+      "Free desktop software — no subscriptions, no paywalls. Download, run, done.",
+    url: "https://shantanudhane.vercel.app/tools",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tools | Shantanu Dhane",
+    description:
+      "Free desktop software — no subscriptions, no paywalls. Download, run, done.",
+  },
 };
+
+// SoftwareApplication JSON-LD per tool — enables Google software rich results
+const toolsJsonLd = TOOLS.map((tool) => ({
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: tool.name,
+  description: tool.desc,
+  applicationCategory: "UtilitiesApplication",
+  operatingSystem: tool.platform.join(", "),
+  softwareVersion: tool.version,
+  fileSize: tool.fileSize,
+  downloadUrl: tool.downloadUrl,
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
+  author: {
+    "@type": "Person",
+    name: "Shantanu Dhane",
+    url: "https://shantanudhane.vercel.app",
+  },
+}));
+
 
 const PLATFORM_ICONS = {
   Windows: "🪟",
@@ -20,7 +60,15 @@ export default function ToolsPage() {
 
   return (
     <main>
+      {toolsJsonLd.map((ld, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
+        />
+      ))}
       <Navbar />
+
 
       {/* ─── HERO ─── */}
       <section
@@ -241,6 +289,26 @@ export default function ToolsPage() {
                           </a>
                         )}
                       </div>
+                      {tool.virusTotalUrl && (
+                        <div style={{ marginTop: 14, display: "flex", alignItems: "center", justifyContent: "center", gap: 6 }}>
+                          <span style={{ fontSize: "0.85rem" }}>🛡️</span>
+                          <a
+                            href={tool.virusTotalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                              fontSize: "0.78rem",
+                              color: "#16a34a",
+                              textDecoration: "none",
+                              fontWeight: 600,
+                              letterSpacing: "0.015em",
+                            }}
+                            className="vt-link"
+                          >
+                            Scan verified clean on VirusTotal
+                          </a>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </FadeIn>

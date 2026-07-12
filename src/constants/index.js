@@ -1,4 +1,4 @@
-export const NAV_LINKS = ["About", "Process", "Skills", "Projects", "Build With Me", "Tools", "Connect"];
+export const NAV_LINKS = ["About", "Process", "Skills", "Projects", "Build With Me", "Tools", "Blog", "Connect"];
 
 export const PRICING_TIERS = [
   {
@@ -310,12 +310,80 @@ export const TOOLS = [
     version: "v1.0.0",
     platform: ["Windows"],
     fileSize: "76.5 MB",
-    // ↓ Replace with your real GitHub Releases URL once you push the .exe there
     downloadUrl: "https://github.com/Dev-Santo44/music-downloader/releases/latest/download/MusicDownloader.exe",
     changelogUrl: "https://github.com/Dev-Santo44/music-downloader/releases",
+    virusTotalUrl: "https://www.virustotal.com/gui/file/86a9f4ea525418b76c8c4a1b0213b91807d9f78ad50a58a74e5025d5d83626e2/detection",
     tags: ["Music", "Downloader", "Windows", "Free"],
     color: "#0ea5e9",
   },
-  // Add more tools here using the same shape ↑
 ];
+
+export const BLOG_POSTS = [
+  {
+    slug: "cheapest-tech-stack-final-year-cs-project",
+    title: "Cheapest Tech Stack for a Final Year CS Project (100% Free Tier)",
+    excerpt: "Stop paying for expensive cloud databases. Here is a battle-tested tech stack that runs entirely on free tiers, loads fast, and will impress your project examiners.",
+    date: "July 10, 2026",
+    readTime: "6 min read",
+    category: "Guides",
+    tags: ["Final Year Projects", "Web Development", "Free Tiers"],
+    content: `When building a final year computer science project, the last thing you want is a surprise bill from AWS or Google Cloud. Many students start building with expensive database instances or paid APIs, only to realize they can't afford to keep them running for their final external evaluation.
+
+Having helped build dozens of academic projects and student startup MVPs in India, I've consolidated a zero-cost stack that checks all requirements for college criteria (security, database integration, clean UI, and fast performance).
+
+### The Battle-Tested Free Stack
+
+1. **Frontend & Hosting: Next.js + Vercel (Free)**
+   Next.js gives you Server-Side Rendering (SSR) out of the box, which is excellent for SEO. Vercel hosts your Next.js application for free with automatic SSL certificates and global CDN caching.
+
+2. **Database: Supabase (PostgreSQL) or MongoDB Atlas (Free Tier)**
+   - **SQL option:** Supabase gives you a free managed PostgreSQL database with 500MB of storage — more than enough for student prototypes.
+   - **NoSQL option:** MongoDB Atlas offers a free M0 tier cluster with 512MB storage and simple API integration.
+
+3. **Authentication: Clerk or Supabase Auth (Free)**
+   Implementing secure sign-up, sign-in, and OAuth (Google, GitHub) takes hours to build from scratch. Clerk or Supabase Auth gives you ready-to-use secure login flows for up to 10,000 active monthly users.
+
+4. **Background / Machine Learning Scripts: Render or PythonAnywhere (Free)**
+   If you have Python scripts for machine learning models or data scrapers, you can run them on Render's Web Services or PythonAnywhere's free tier.
+
+### What Examiners Look For
+
+To score high marks, your project must address three core parameters:
+- **Relational Integrity / Schema Structure:** Clearly document your tables or collections.
+- **Security:** Demonstrate that API endpoints are protected and passwords are never stored in plain text.
+- **Smooth Deployment:** Have a live link ready. A live URL makes a massive difference compared to running it locally on localhost:3000 where dependency errors can crash the demo.`
+  },
+  {
+    slug: "how-to-build-habit-tracker-google-cloud-run",
+    title: "How I Built a High-Performance Habit Tracker on Google Cloud Run",
+    excerpt: "A detailed breakdown of building and deploying a production-grade habit tracker using TypeScript, React, and Google Cloud Run for optimal scaling and minimal cost.",
+    date: "July 12, 2026",
+    readTime: "8 min read",
+    category: "Case Studies",
+    tags: ["TypeScript", "Cloud Run", "Productivity Apps"],
+    content: `This case study walks through the architecture, deployment, and optimization of my live [Habit Tracker](https://habit-tracker-886740832356.us-central1.run.app/) application.
+
+The goal was to create a highly responsive application that handles peak user traffic while keeping deployment overhead and hosting costs to a minimum.
+
+### Architecture Breakdown
+
+- **Language:** TypeScript for compile-time safety and self-documenting code.
+- **Frontend Framework:** React with a lightweight, optimized state manager to handle smooth interactions and fast data synchronization.
+- **Backend / Deployment:** Google Cloud Run. Google Cloud Run allows us to package our application inside a Docker container and automatically scales down to zero when there's no traffic.
+
+### Why Google Cloud Run?
+
+For student startup MVPs and personal utility tools, Google Cloud Run's pricing model is unmatched:
+- **Scale-to-Zero:** If nobody uses the app at 3 AM, you pay absolutely $0.
+- **High Concurrency:** A single instance can handle up to 80. Go containers startup in milliseconds.
+- **Custom Domains:** Seamless custom domain routing and built-in HTTPS management.
+
+### Key Optimizations
+
+1. **Minimized Docker Image Size:** Used a multi-stage Docker build to keep the production runner image under 50MB, significantly reducing cold start latency.
+2. **Optimized API Caching:** Implemented stale-while-revalidate client caching for habit progress data, saving thousands of database read operations.
+3. **Database Conn Pool Management:** Leveraged serverless-friendly connection pooling to prevent database exhaustion under rapid traffic spikes.`
+  }
+];
+
 
