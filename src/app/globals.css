@@ -167,6 +167,14 @@ textarea { resize: vertical; min-height: 120px; }
   margin-bottom: 12px;
 }
 
+.footer-link {
+  font-size: 0.82rem;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-link:hover { color: #0ea5e9; }
+
 @media (max-width: 768px) {
   .hero-grid { flex-direction: column !important; }
   .process-grid { grid-template-columns: 1fr !important; }
