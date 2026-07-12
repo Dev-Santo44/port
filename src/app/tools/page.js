@@ -14,7 +14,7 @@ export const metadata = {
     title: "Tools | Shantanu Dhane",
     description:
       "Free desktop software — no subscriptions, no paywalls. Download, run, done.",
-    url: "https://shantanudhane.vercel.app/tools",
+    url: "https://port-iota-steel-61.vercel.app/tools",
     type: "website",
   },
   twitter: {
@@ -44,7 +44,7 @@ const toolsJsonLd = TOOLS.map((tool) => ({
   author: {
     "@type": "Person",
     name: "Shantanu Dhane",
-    url: "https://shantanudhane.vercel.app",
+    url: "https://port-iota-steel-61.vercel.app",
   },
 }));
 

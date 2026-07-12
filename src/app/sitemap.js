@@ -1,6 +1,6 @@
 import { BLOG_POSTS } from "@/constants";
 
-const BASE_URL = "https://shantanudhane.vercel.app";
+const BASE_URL = "https://port-iota-steel-61.vercel.app";
 
 export default function sitemap() {
   const posts = BLOG_POSTS.map((post) => ({

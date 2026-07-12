@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: `${post.title} | Shantanu Dhane`,
       description: post.excerpt,
-      url: `https://shantanudhane.vercel.app/blog/${slug}`,
+      url: `https://port-iota-steel-61.vercel.app/blog/${slug}`,
       type: "article",
       publishedTime: new Date().toISOString(),
     },
@@ -62,19 +62,19 @@ export default async function BlogPostPage({ params }) {
     author: {
       "@type": "Person",
       name: "Shantanu Dhane",
-      url: "https://shantanudhane.vercel.app",
+      url: "https://port-iota-steel-61.vercel.app",
     },
     publisher: {
       "@type": "Organization",
       name: "Shantanu Dhane Portfolio",
       logo: {
         "@type": "ImageObject",
-        url: "https://shantanudhane.vercel.app/favicon.ico",
+        url: "https://port-iota-steel-61.vercel.app/favicon.ico",
       },
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://shantanudhane.vercel.app/blog/${slug}`,
+      "@id": `https://port-iota-steel-61.vercel.app/blog/${slug}`,
     },
   };
 

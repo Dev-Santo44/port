@@ -11,7 +11,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Shantanu Dhane",
-  url: "https://shantanudhane.vercel.app",
+  url: "https://port-iota-steel-61.vercel.app",
   jobTitle: "Full Stack Developer",
   description:
     "Custom Project & MVP Developer specializing in building end-to-end software projects for IT and CS students.",

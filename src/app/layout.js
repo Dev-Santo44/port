@@ -13,7 +13,7 @@ const syne = Syne({
   variable: "--font-syne",
 });
 
-const BASE_URL = "https://shantanudhane.vercel.app";
+const BASE_URL = "https://port-iota-steel-61.vercel.app";
 
 export const metadata = {
   metadataBase: new URL(BASE_URL),

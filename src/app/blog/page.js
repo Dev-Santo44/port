@@ -15,7 +15,7 @@ export const metadata = {
     title: "Blog & Case Studies | Shantanu Dhane",
     description:
       "Guides, case studies, and tutorials on building custom software projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
-    url: "https://shantanudhane.vercel.app/blog",
+    url: "https://port-iota-steel-61.vercel.app/blog",
     type: "website",
   },
   twitter: {

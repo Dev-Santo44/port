@@ -18,7 +18,7 @@ export const metadata = {
     title: "Build With Me | Custom Project & MVP Developer",
     description:
       "Get expert help with your CS/IT project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
-    url: "https://shantanudhane.vercel.app/build-with-me",
+    url: "https://port-iota-steel-61.vercel.app/build-with-me",
     type: "website",
   },
   twitter: {

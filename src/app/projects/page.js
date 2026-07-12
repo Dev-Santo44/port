@@ -12,7 +12,7 @@ export const metadata = {
     title: "Projects | Shantanu Dhane",
     description:
       "Explore projects from B2B platforms to AI-driven systems and IoT applications.",
-    url: "https://shantanudhane.vercel.app/projects",
+    url: "https://port-iota-steel-61.vercel.app/projects",
     type: "website",
   },
   twitter: {
