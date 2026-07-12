@@ -52,6 +52,9 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "google4165e3c2aa94f9ca",
+  },
 };
 
 export default function RootLayout({ children }) {
