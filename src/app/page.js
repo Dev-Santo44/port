@@ -14,7 +14,7 @@ const personJsonLd = {
   url: "https://shantanudhane.vercel.app",
   jobTitle: "Full Stack Developer",
   description:
-    "Final Year Project & MVP Developer specializing in building end-to-end software projects for IT and CS students.",
+    "Custom Project & MVP Developer specializing in building end-to-end software projects for IT and CS students.",
   sameAs: [
     "https://github.com/Dev-Santo44",
     "https://linkedin.com/in/shantanu-dhane44",

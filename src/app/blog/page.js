@@ -7,14 +7,14 @@ import { BLOG_POSTS } from "@/constants";
 export const metadata = {
   title: "Blog & Case Studies",
   description:
-    "Guides, case studies, and tutorials on building final year projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
+    "Guides, case studies, and tutorials on building custom software projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
   alternates: {
     canonical: "/blog",
   },
   openGraph: {
     title: "Blog & Case Studies | Shantanu Dhane",
     description:
-      "Guides, case studies, and tutorials on building final year projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
+      "Guides, case studies, and tutorials on building custom software projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
     url: "https://shantanudhane.vercel.app/blog",
     type: "website",
   },
@@ -22,7 +22,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Blog & Case Studies | Shantanu Dhane",
     description:
-      "Guides, case studies, and tutorials on building final year projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
+      "Guides, case studies, and tutorials on building custom software projects, startup MVPs, and cost-effective tech stacks for IT & CS students.",
   },
 };
 

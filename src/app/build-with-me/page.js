@@ -10,22 +10,22 @@ import { SERVICES, PROCESS } from "@/constants";
 export const metadata = {
   title: "Build With Me | CS Project & MVP Help",
   description:
-    "Need help with your final year CS/IT project or building a student startup MVP? Hire Shantanu Dhane for web development, app development, AI integration, and documentation. Pricing starts at ₹5,000.",
+    "Need help with your CS/IT project or building a student startup MVP? Hire Shantanu Dhane for web development, app development, AI integration, and documentation. Pricing starts at ₹5,000.",
   alternates: {
     canonical: "/build-with-me",
   },
   openGraph: {
-    title: "Build With Me | Final Year Project & MVP Developer",
+    title: "Build With Me | Custom Project & MVP Developer",
     description:
-      "Get expert help with your CS/IT final year project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
+      "Get expert help with your CS/IT project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
     url: "https://shantanudhane.vercel.app/build-with-me",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Build With Me | Final Year Project & MVP Developer",
+    title: "Build With Me | Custom Project & MVP Developer",
     description:
-      "Get expert help with your CS/IT final year project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
+      "Get expert help with your CS/IT project or startup MVP in India. Transparent pricing, full code, report documentation, and submission support.",
   },
 };
 

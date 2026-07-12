@@ -14,7 +14,7 @@ export default function Hero() {
           <div style={{ flex: 1, maxWidth: 580 }}>
             <div className="hero-badge" style={{ opacity: 1, animation: "fadeIn 0.6s ease" }}>
               <span className="dot"></span>
-              Available for projects · Final Year & Student Startups
+              Available for projects · Custom Dev & Startups
             </div>
             <h1 style={{
               fontFamily: "var(--font-syne), sans-serif",
@@ -25,8 +25,8 @@ export default function Hero() {
               color: "#0f172a",
               marginBottom: 20,
             }}>
-              I Build <span style={{ color: "#0ea5e9" }}>Final Year Projects</span> &<br />
-              Student Startup <span style={{ position: "relative", display: "inline-block" }}>
+              I Build <span style={{ color: "#0ea5e9" }}>Custom Software</span> &<br />
+              Startup <span style={{ position: "relative", display: "inline-block" }}>
                 MVPs
                 <span style={{
                   position: "absolute", bottom: 2, left: 0, right: 0, height: 4,
@@ -36,7 +36,7 @@ export default function Hero() {
               </span>
             </h1>
             <p style={{ fontSize: "1.05rem", color: "#64748b", lineHeight: 1.7, marginBottom: 36, maxWidth: 480 }}>
-              Need help with your CS/IT project? I'm <strong style={{ color: "#0f172a" }}>Shantanu Dhane</strong> — a dedicated final year project developer specializing in custom academic software and student startup MVPs in India. Get complete source code, report documentation, and submission support.
+              Need help with your CS/IT project? I'm <strong style={{ color: "#0f172a" }}>Shantanu Dhane</strong> — a developer specializing in custom academic software and startup MVPs. Get complete source code, report documentation, and deployment support.
             </p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
               <button className="cta-btn" onClick={() => scrollTo("Connect")}>Start a Project →</button>

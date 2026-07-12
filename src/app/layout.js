@@ -18,18 +18,18 @@ const BASE_URL = "https://shantanudhane.vercel.app";
 export const metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Shantanu Dhane | Final Year Project & MVP Developer for CS/IT Students",
+    default: "Shantanu Dhane | Custom Project & MVP Developer for CS/IT Students",
     template: "%s | Shantanu Dhane",
   },
   description:
-    "Need help with your CS/IT final year project in India? Shantanu Dhane builds custom final year projects, MVPs for student startups, and academic software with source code and documentation.",
+    "Need help with your CS/IT project in India? Shantanu Dhane builds custom projects, MVPs for student startups, and academic software with source code and documentation.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Shantanu Dhane | Final Year Project & MVP Developer for CS Students",
+    title: "Shantanu Dhane | Custom Project & MVP Developer for CS Students",
     description:
-      "Struggling with your IT/CS final year project or building an MVP for a student startup? Get full source code, documentation, and support till submission.",
+      "Struggling with your IT/CS project or building an MVP for a student startup? Get full source code, documentation, and support till submission.",
     url: BASE_URL,
     siteName: "Shantanu Dhane",
     locale: "en_US",
@@ -37,9 +37,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shantanu Dhane | Final Year Project & MVP Developer",
+    title: "Shantanu Dhane | Custom Project & MVP Developer",
     description:
-      "Struggling with your IT/CS final year project or building an MVP for a student startup? Get full source code, documentation, and support till submission.",
+      "Struggling with your IT/CS project or building an MVP for a student startup? Get full source code, documentation, and support till submission.",
   },
   robots: {
     index: true,
