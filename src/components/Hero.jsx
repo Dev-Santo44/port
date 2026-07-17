@@ -36,7 +36,7 @@ export default function Hero() {
               </span>
             </h1>
             <p style={{ fontSize: "1.05rem", color: "#64748b", lineHeight: 1.7, marginBottom: 36, maxWidth: 480 }}>
-              Need help with your CS/IT project? I'm <strong style={{ color: "#0f172a" }}>Shantanu Dhane</strong> — a developer specializing in custom academic software and startup MVPs. Get complete source code, report documentation, and deployment support.
+              I'm <strong style={{ color: "#0f172a" }}>Shantanu Dhane</strong> — a full-stack developer specializing in building custom software solutions and startup MVPs. From web apps to AI-powered tools, I turn ideas into production-ready products.
             </p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
               <button className="cta-btn" onClick={() => scrollTo("Connect")}>Start a Project →</button>
